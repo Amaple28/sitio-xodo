@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pousada Sítio Xodó - Seu Refúgio na Serra do Cipó</title>
+    <link rel="icon" type="image/png" href="images/icon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Lora:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+        .font-lora { font-family: 'Lora', serif; }
+        .bg-xodo-green { background-color: #4A6741; }
+        .text-xodo-green { color: #4A6741; }
+        .bg-xodo-beige { background-color: #F9F7F2; }
+        .bg-xodo-gold { background-color: #C99A57; }
+        .hero-overlay { background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.5)); }
+        .bg-xodo-deep { background-color: #174B3A; }
+        .reviews-track { transition: transform 0.55s ease; }
+        .logo-dark { filter: brightness(0) saturate(100%); }
+    </style>
+</head>
+<body class="bg-white text-gray-900 overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center">
+                    <img src="images/logo.png" alt="Pousada Sítio Xodó" class="logo-dark h-10 w-auto object-contain">
+                </a>
+                <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-600">
+                    <a href="index.html" class="text-xodo-green">Início</a>
+                    <a href="#acomodacoes" class="hover:text-xodo-green transition">Acomodações</a>
+                    <a href="#experiencias" class="hover:text-xodo-green transition">Experiências</a>
+                    <a href="#contato" class="hover:text-xodo-green transition">Contato</a>
+                    <button type="button" data-wa-message="Olá! Vim pelo botão Reservar do topo da página inicial e quero consultar disponibilidade na Pousada Sítio Xodó." class="bg-xodo-green text-white px-5 py-2 rounded-full hover:bg-green-800 transition shadow-sm">Reservar</button>
+                </div>
+                <div class="md:hidden">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <img src="images/hero.png" 
+             alt="Pousada Sítio Xodó" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 hero-overlay"></div>
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto" data-aos="fade-up">
+            <span class="text-white/90 text-sm font-semibold tracking-widest uppercase mb-4 block">Pousada na Serra do Cipó - Hospedagem com Natureza</span>
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-tight">
+                Pousada na <br> Serra do Cipó
+            </h1>
+            <p class="text-lg md:text-xl text-white/90 mb-10 max-w-2xl mx-auto font-lora">
+                Hospede-se em chalés, suítes ou apartamentos aconchegantes frente à Cachoeira Véu da Noiva. Piscina climatizada, sauna, Wi-Fi fibra e café da manhã mineiro incluso.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button type="button" data-wa-message="Olá! Vim pelo destaque principal do site e quero consultar disponibilidade na Pousada Sítio Xodó." class="bg-xodo-green text-white px-8 py-4 rounded-full font-bold flex items-center justify-center gap-2 hover:scale-105 transition shadow-lg">
+                    Consultar Disponibilidade <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                </button>
+                <a href="#acomodacoes" class="bg-white/10 backdrop-blur-md border border-white/30 text-white px-8 py-4 rounded-full font-bold hover:bg-white/20 transition inline-flex items-center justify-center">
+                    Conhecer Mais
+                </a>
+            </div>
+        </div>
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-white animate-bounce flex flex-col items-center">
+            <span class="text-xs uppercase tracking-widest mb-2">Explore</span>
+            <i data-lucide="chevron-down" class="w-6 h-6"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="relative py-24 bg-white overflow-hidden">
+        <div class="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-xodo-beige to-transparent"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-[1.05fr_0.95fr] gap-12 lg:gap-16 items-center">
+                <div data-aos="fade-right">
+                    <span class="text-sm font-semibold tracking-widest uppercase text-amber-700">Sobre o Sítio Xodó</span>
+                    <h2 class="mt-5 text-4xl md:text-5xl font-bold text-slate-700 leading-tight">
+                        Um refúgio encantador na Serra do Cipó, unindo conforto, aventura e natureza.
+                    </h2>
+                    <div class="mt-8 border-l-4 border-amber-600/70 pl-6">
+                        <p class="font-lora text-2xl leading-relaxed text-slate-500 italic">
+                            Desfrute de uma pousada acolhedora, com café da manhã, piscina e aventuras como trilhas, rapel e passeios, tudo em meio à natureza exuberante da Serra do Cipó.
+                        </p>
+                    </div>
+                    <p class="mt-8 max-w-2xl text-lg leading-9 text-slate-600">
+                        Há mais de 35 anos, criamos uma experiência pensada para quem quer desacelerar sem abrir mão de conforto. Aqui, cada detalhe convida você a viver dias leves, cercados por montanhas, cachoeiras e hospitalidade mineira.
+                    </p>
+                    <div class="mt-10 flex flex-col sm:flex-row gap-4">
+                        <a href="#acomodacoes" class="inline-flex items-center justify-center gap-3 bg-xodo-green px-8 py-4 rounded-full text-white font-bold text-lg hover:bg-green-800 transition shadow-lg shadow-green-900/10">
+                            Quero conhecer a pousada
+                            <i data-lucide="circle-arrow-right" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#acomodacoes" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full border border-slate-200 text-slate-700 font-semibold hover:border-xodo-green hover:text-xodo-green transition">
+                            Ver acomodações
+                            <i data-lucide="bed-double" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="relative" data-aos="fade-left">
+                    <div class="relative ml-auto max-w-2xl">
+                        <img src="images/about.png" alt="Área externa da Pousada Sítio Xodó" class="w-full min-h-[420px] rounded-[2rem] object-cover shadow-2xl shadow-black/10">
+
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiences Section -->
+    <section id="experiencias" class="py-24 bg-xodo-deep overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 xl:grid-cols-[1.18fr_0.82fr] gap-0 rounded-[2.5rem] overflow-hidden shadow-2xl shadow-black/20 bg-xodo-deep border border-white/10">
+                <div class="relative min-h-[420px] lg:min-h-[620px] bg-[#1D5B48]">
+                    <img
+                        src="images/escalada.png"
+                        alt="Aventuras e paisagens na Serra do Cipó"
+                        class="absolute inset-0 w-full h-full object-cover object-[center_35%]"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-[#174B3A]/18"></div>
+                    <div class="absolute inset-y-0 right-[-1px] hidden lg:block w-16 xl:w-20 bg-[#D1A15C] rounded-l-full"></div>
+                    <div class="absolute inset-y-0 right-6 xl:right-8 hidden lg:block w-10 xl:w-14 bg-xodo-deep rounded-l-full"></div>
+                </div>
+
+                <div class="relative px-7 py-12 sm:px-10 lg:px-14 lg:py-16 text-white">
+                    <div class="absolute -top-16 -right-16 w-48 h-48 rounded-full border-[26px] border-[#D1A15C] opacity-90"></div>
+                    <div class="absolute top-10 right-10 w-24 h-24 rounded-full border-[14px] border-[#D1A15C] opacity-90"></div>
+
+                    <div class="relative z-10">
+                        <span class="text-sm font-semibold tracking-widest uppercase text-[#DFA95D]">A Serra do Cipó espera por você!</span>
+                        <h2 class="mt-6 text-4xl md:text-5xl font-bold leading-tight max-w-xl">
+                            Aqui você encontra o equilíbrio perfeito entre descanso e aventura.
+                        </h2> 
+
+                        <div class="mt-10 h-px bg-white/15"></div>
+
+                        <div class="mt-10 space-y-7">
+                            <div class="flex items-start gap-5">
+                                <div class="w-16 h-16 rounded-full bg-[#D1A15C] text-white flex items-center justify-center shrink-0">
+                                    <i data-lucide="waves" class="w-8 h-8"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-2xl font-bold text-[#DFA95D]">Cachoeiras</h3>
+                                    <p class="mt-2 text-lg leading-8 text-white/95">Véu da Noiva, Cachoeira Grande, Cachoeira da Farofa e outros cenários para banho e contemplação.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-5">
+                                <div class="w-16 h-16 rounded-full bg-[#D1A15C] text-white flex items-center justify-center shrink-0">
+                                    <i data-lucide="map" class="w-8 h-8"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-2xl font-bold text-[#DFA95D]">Trilhas</h3>
+                                    <p class="mt-2 text-lg leading-8 text-white/95">Travessão, Encontro dos Rios, Morro da Pedreira e percursos para todos os ritmos.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-5">
+                                <div class="w-16 h-16 rounded-full bg-[#D1A15C] text-white flex items-center justify-center shrink-0">
+                                    <i data-lucide="bike" class="w-8 h-8"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-2xl font-bold text-[#DFA95D]">Atividades</h3>
+                                    <p class="mt-2 text-lg leading-8 text-white/95">Rapel, mountain bike, passeios de jeep e experiências ao ar livre para casais, famílias e grupos.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="#acomodacoes" class="mt-12 inline-flex w-full items-center justify-center gap-3 rounded-full border border-white/70 bg-[#0D7A4B] px-8 py-4 text-xl font-bold text-white transition hover:bg-[#0B6B41]">
+                            Quero saber mais
+                            <i data-lucide="circle-arrow-right" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> 
+
+    <!-- Accommodations Section -->
+    <section id="acomodacoes" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6" data-aos="fade-right">
+                <div>
+                    <h2 class="text-3xl md:text-5xl font-bold text-gray-900 mb-4">Escolha Sua <br> <span class="text-xodo-green">Acomodação Ideal</span></h2>
+                    <p class="text-gray-600 max-w-xl">7 opções de hospedagem: desde apartamentos econômicos até chalés privativos e flats familiares.</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="group rounded-3xl overflow-hidden bg-white border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-500" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663243552719/kMByHXps4HWdmRWoVQrr8y/chale-real_e196c14c.jpg" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                        <div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-xodo-green">A partir de R$ 239</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-2">Apartamento Standard</h3>
+                        <p class="text-gray-500 text-sm mb-6">Casais com orçamento</p>
+                        <ul class="space-y-3 mb-8 text-sm text-gray-600">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i> Cama de casal</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i> TV e frigobar</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i> Banheiro privativo</li>
+                        </ul>
+                        <a href="apartamentos.html" class="block text-center w-full bg-gray-50 text-gray-800 py-3 rounded-full font-bold hover:bg-xodo-green hover:text-white transition">Consultar</a>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="group rounded-3xl overflow-hidden bg-white border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-500" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663243552719/kMByHXps4HWdmRWoVQrr8y/chale-rede_397bc416.jpg" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                        <div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-xodo-green">A partir de R$ 360</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-2">Chalés Privativos</h3>
+                        <p class="text-gray-500 text-sm mb-6">Casais que buscam privacidade</p>
+                        <ul class="space-y-3 mb-8 text-sm text-gray-600">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i> Varanda com rede</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i> Integrado à natureza</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i> Cama de casal</li>
+                        </ul>
+                        <a href="chales.html" class="block text-center w-full bg-gray-50 text-gray-800 py-3 rounded-full font-bold hover:bg-xodo-green hover:text-white transition">Consultar</a>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="group rounded-3xl overflow-hidden bg-white border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-500" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663243552719/kMByHXps4HWdmRWoVQrr8y/hero-pousada-VWucWdLkCk3MYhxWenDwxi.webp" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                        <div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-xodo-green">A partir de R$ 347</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-2">Flat Família</h3>
+                        <p class="text-gray-500 text-sm mb-6">Famílias e grupos</p>
+                        <ul class="space-y-3 mb-8 text-sm text-gray-600">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i> Até 6 pessoas</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i> Mais espaço</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i> Conforto total</li>
+                        </ul>
+                        <a href="familiares.html" class="block text-center w-full bg-gray-50 text-gray-800 py-3 rounded-full font-bold hover:bg-xodo-green hover:text-white transition">Consultar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Info Section -->
+    <section class="py-24 bg-white border-t border-slate-100 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 xl:grid-cols-[0.9fr_1.1fr] gap-8 items-start">
+            <div class="max-w-3xl" data-aos="fade-up">
+                <span class="text-sm font-semibold tracking-widest uppercase text-amber-700">Informações importantes</span>
+                <h2 class="mt-4 text-4xl md:text-5xl font-bold text-slate-800 leading-tight">Tudo o que você precisa saber antes de reservar.</h2>
+
+                <div class="mt-8 rounded-[2rem] bg-[#10392F] p-8 text-white shadow-2xl shadow-slate-900/10" data-aos="fade-up" data-aos-delay="80">
+                    <span class="inline-flex rounded-full bg-white/15 px-4 py-2 text-sm font-bold uppercase tracking-[0.24em] text-white/80">Hospedagem prática</span>
+                    <h3 class="mt-5 text-3xl font-bold leading-tight">Café mineiro incluso e uma rotina simples para você só pensar em descansar.</h3>
+                    <div class="mt-8 grid grid-cols-2 gap-4">
+                        <div class="rounded-[1.5rem] bg-white/10 p-5">
+                            <p class="text-sm uppercase tracking-[0.2em] text-white/65">Café da manhã</p>
+                            <p class="mt-2 text-2xl font-extrabold">08h às 10h</p>
+                        </div>
+                        <div class="rounded-[1.5rem] bg-white/10 p-5">
+                            <p class="text-sm uppercase tracking-[0.2em] text-white/65">Estadia mínima</p>
+                            <p class="mt-2 text-2xl font-extrabold">2 diárias</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 xl:pt-12">
+                <article class="rounded-[1.75rem] border border-slate-200 bg-[#F7F4EE] p-6 shadow-lg shadow-slate-900/5" data-aos="fade-up">
+                    <div class="flex items-center justify-between gap-4">
+                        <h3 class="text-2xl font-bold text-slate-900">Reserva</h3>
+                        <span class="inline-flex h-12 min-w-12 items-center justify-center rounded-full bg-[#D1A15C] px-4 text-base font-extrabold text-white">01</span>
+                    </div>
+                    <div class="mt-5 space-y-3 text-base leading-7 text-slate-600">
+                        <p>Mínimo de 2 diárias.</p>
+                        <p>1 diária apenas com até 24h de antecedência.</p>
+                        <p>Semana já trabalha com valores promocionais.</p>
+                    </div>
+                </article>
+                <article class="rounded-[1.75rem] border border-slate-200 bg-white p-6 shadow-lg shadow-slate-900/5" data-aos="fade-up" data-aos-delay="80">
+                    <div class="flex items-center justify-between gap-4">
+                        <h3 class="text-2xl font-bold text-slate-900">Pagamento</h3>
+                        <span class="inline-flex h-12 min-w-12 items-center justify-center rounded-full bg-xodo-green px-4 text-base font-extrabold text-white">02</span>
+                    </div>
+                    <div class="mt-5 space-y-3 text-base leading-7 text-slate-600">
+                        <p>50% antecipado para garantir a reserva.</p>
+                        <p>50% restantes no check-in.</p>
+                        <p>Pix, cartão, depósito e parcelamento no cartão.</p>
+                    </div>
+                </article>
+                <article class="rounded-[1.75rem] border border-slate-200 bg-white p-6 shadow-lg shadow-slate-900/5" data-aos="fade-up" data-aos-delay="160">
+                    <div class="flex items-center justify-between gap-4">
+                        <h3 class="text-2xl font-bold text-slate-900">Horários</h3>
+                        <span class="inline-flex h-12 min-w-12 items-center justify-center rounded-full bg-slate-900 px-4 text-base font-extrabold text-white">03</span>
+                    </div>
+                    <div class="mt-5 grid grid-cols-2 gap-3">
+                        <div class="rounded-[1.25rem] bg-slate-50 p-4">
+                            <p class="text-sm uppercase tracking-[0.15em] text-slate-400" style="font-size: 0.789rem;">Check-in</p>
+                            <p class="mt-2 text-2xl font-extrabold text-slate-900">13h30</p>
+                        </div>
+                        <div class="rounded-[1.25rem] bg-slate-50 p-4">
+                            <p class="text-sm uppercase tracking-[0.15em] text-slate-400" style="font-size: 0.789rem;">Check-out</p>
+                            <p class="mt-2 text-2xl font-extrabold text-slate-900">13h30</p>
+                        </div>
+                    </div>
+                </article>
+                <article class="rounded-[1.75rem] border border-slate-200 bg-[#F7F4EE] p-6 shadow-lg shadow-slate-900/5" data-aos="fade-up" data-aos-delay="240">
+                    <div class="flex items-center justify-between gap-4">
+                        <h3 class="text-2xl font-bold text-slate-900">Políticas</h3>
+                        <span class="inline-flex h-12 min-w-12 items-center justify-center rounded-full bg-[#D1A15C] px-4 text-base font-extrabold text-white">04</span>
+                    </div>
+                    <div class="mt-5 flex flex-wrap gap-3">
+                        <span class="inline-flex items-center rounded-full bg-white px-4 py-2 text-sm font-semibold text-slate-700">Crianças permitidas</span>
+                        <span class="inline-flex items-center rounded-full bg-white px-4 py-2 text-sm font-semibold text-slate-700">Pets com taxa</span>
+                        <span class="inline-flex items-center rounded-full bg-white px-4 py-2 text-sm font-semibold text-slate-700">Feriados com tarifa especial</span>
+                    </div>
+                </article>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-24 bg-[#F7F4EE] border-t border-slate-100">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center" data-aos="fade-up">
+                <span class="text-sm font-semibold tracking-widest uppercase text-amber-700">Perguntas frequentes</span>
+                <h2 class="mt-4 text-4xl md:text-5xl font-bold text-slate-800">Dúvidas rápidas antes da sua viagem.</h2>
+            </div>
+
+            <div class="mt-12 space-y-4">
+                <details class="group rounded-[1.5rem] bg-white p-6 shadow-lg shadow-slate-900/5" data-aos="fade-up" open>
+                    <summary class="cursor-pointer list-none text-xl font-bold text-slate-900">Tem piscina?</summary>
+                    <p class="mt-4 text-lg leading-8 text-slate-600">Sim, temos uma piscina climatizada e uma piscina externa.</p>
+                </details>
+                <details class="group rounded-[1.5rem] bg-white p-6 shadow-lg shadow-slate-900/5" data-aos="fade-up">
+                    <summary class="cursor-pointer list-none text-xl font-bold text-slate-900">Tem cachoeira perto?</summary>
+                    <p class="mt-4 text-lg leading-8 text-slate-600">Sim. A Cachoeira Véu da Noiva fica a cerca de 450 metros da pousada.</p>
+                </details>
+                <details class="group rounded-[1.5rem] bg-white p-6 shadow-lg shadow-slate-900/5" data-aos="fade-up">
+                    <summary class="cursor-pointer list-none text-xl font-bold text-slate-900">Tem almoço ou jantar?</summary>
+                    <p class="mt-4 text-lg leading-8 text-slate-600">Não. O café da manhã já está incluso e temos parcerias com restaurantes próximos, com desconto para hóspedes da pousada.</p>
+                </details>
+                <details class="group rounded-[1.5rem] bg-white p-6 shadow-lg shadow-slate-900/5" data-aos="fade-up">
+                    <summary class="cursor-pointer list-none text-xl font-bold text-slate-900">Tem Wi-Fi?</summary>
+                    <p class="mt-4 text-lg leading-8 text-slate-600">Sim, temos internet fibra.</p>
+                </details>
+                <details class="group rounded-[1.5rem] bg-white p-6 shadow-lg shadow-slate-900/5" data-aos="fade-up">
+                    <summary class="cursor-pointer list-none text-xl font-bold text-slate-900">Precisa de carro?</summary>
+                    <p class="mt-4 text-lg leading-8 text-slate-600">É recomendado, mas não obrigatório.</p>
+                </details>
+                <details class="group rounded-[1.5rem] bg-white p-6 shadow-lg shadow-slate-900/5" data-aos="fade-up">
+                    <summary class="cursor-pointer list-none text-xl font-bold text-slate-900">Tem estacionamento?</summary>
+                    <p class="mt-4 text-lg leading-8 text-slate-600">Sim, o estacionamento é gratuito.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="py-24 bg-[#F7F4EE] overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-[1.5fr_1.05fr] gap-12 lg:gap-16 items-center">
+                <div class="relative" data-aos="fade-right">
+                    <img src="images/about.png" alt="Área da pousada para relaxar" class="w-full rounded-[2rem] object-cover min-h-[420px] shadow-2xl shadow-slate-900/10">
+                    <div class="absolute right-6 top-1/2 -translate-y-1/2 bg-white rounded-2xl shadow-xl shadow-slate-900/10 overflow-hidden w-40">
+                        <div class="px-5 py-4 text-center">
+                            <span class="inline-flex rounded-full bg-yellow-400 px-3 py-1 text-xs font-extrabold uppercase tracking-wide text-white">Excelente</span>
+                            <p class="mt-4 text-5xl font-extrabold text-slate-700">4,9</p>
+                            <div class="mt-3 flex items-center justify-center gap-1 text-yellow-400">
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star-half" class="w-4 h-4 fill-current"></i>
+                            </div>
+                            <p class="mt-3 text-sm leading-6 text-slate-500">Feedback dos hóspedes</p>
+                        </div>
+                        <div class="bg-xodo-green px-5 py-3 text-center text-lg font-bold text-white">Sítio Xodó</div>
+                    </div>
+                </div>
+
+                <div class="relative" data-aos="fade-left">
+                    <i data-lucide="quote" class="absolute -top-6 right-0 w-24 h-24 text-slate-200"></i>
+                    <span class="text-sm font-semibold tracking-widest uppercase text-amber-700">Veja o que nossos hóspedes dizem:</span>
+                    <h2 class="mt-5 max-w-2xl text-4xl md:text-5xl font-bold text-slate-700 leading-tight">
+                        Histórias reais de quem viveu momentos inesquecíveis na Pousada Sítio Xodó.
+                    </h2>
+                    <div class="mt-8 overflow-hidden">
+                        <div id="reviews-track" class="reviews-track flex">
+                            <article class="w-full shrink-0 pr-1">
+                                <div class="flex items-center gap-1 text-amber-400">
+                                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                                </div>
+                                <p class="mt-10 max-w-2xl text-2xl leading-10 text-slate-600">
+                                    “Lugar lindo pra ter dias de descanso e sossego. Ambiente agradável comida maravilhosa! Excelente profissionais e ótima localização. Próximo aos pontos turísticos e as melhores cachoeiras trilhas e Camp.”
+                                </p>
+                                <div class="mt-10 flex items-center gap-4">
+                                    <div class="w-16 h-16 rounded-full bg-gradient-to-br from-amber-300 to-orange-400 flex items-center justify-center text-white text-xl font-extrabold">AV</div>
+                                    <div>
+                                        <p class="text-2xl font-bold text-slate-900">Adriano Valério</p>
+                                        <p class="text-lg text-slate-500">Local Guide • Nível 8</p>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="w-full shrink-0 pr-1">
+                                <div class="flex items-center gap-1 text-amber-400">
+                                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                                </div>
+                                <p class="mt-10 max-w-2xl text-2xl leading-10 text-slate-600">
+                                    “Pousada/Sítio bem próxima ao centro e quase do lado do Supermercado BH. Ótimas suítes em meio a natureza. Café da manhã tipicamente mineiro. Possui estacionamento, recomendo com certeza.”
+                                </p>
+                                <div class="mt-10 flex items-center gap-4">
+                                    <div class="w-16 h-16 rounded-full bg-gradient-to-br from-green-400 to-emerald-600 flex items-center justify-center text-white text-xl font-extrabold">RI</div>
+                                    <div>
+                                        <p class="text-2xl font-bold text-slate-900">Ricardo Inácio</p>
+                                        <p class="text-lg text-slate-500">Local Guide • Nível 8</p>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="w-full shrink-0 pr-1">
+                                <div class="flex items-center gap-1 text-amber-400">
+                                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                                </div>
+                                <p class="mt-10 max-w-2xl text-2xl leading-10 text-slate-600">
+                                    “Ficamos muito felizes com a recepção neste adorável local. Tudo preparado com carinho, dedicação e amor. O café da manhã maravilho, tudo perfeito... Fomos muito bem recebidos pelo Cristiano. Vamos voltar com certeza. Deixamos nosso muito obrigada.”
+                                </p>
+                                <div class="mt-10 flex items-center gap-4">
+                                    <div class="w-16 h-16 rounded-full bg-gradient-to-br from-sky-400 to-indigo-500 flex items-center justify-center text-white text-xl font-extrabold">QC</div>
+                                    <div>
+                                        <p class="text-2xl font-bold text-slate-900">Quem é Chaves?</p>
+                                        <p class="text-lg text-slate-500">Local Guide • Nível 8</p>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="w-full shrink-0 pr-1">
+                                <div class="flex items-center gap-1 text-amber-400">
+                                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                                </div>
+                                <p class="mt-10 max-w-2xl text-2xl leading-10 text-slate-600">
+                                    “Gostaria de agradecer imensamente a hospedagem os 5 dias que passei com minha família hospedada na pousada, simples, aconchegante café frequento, tipicamente mineiro, Cristiano e Fabiana muito solícitos, educados, prestativos! Energia maravilhosa, muito empáticos.”
+                                </p>
+                                <div class="mt-10 flex items-center gap-4">
+                                    <div class="w-16 h-16 rounded-full bg-gradient-to-br from-rose-300 to-fuchsia-500 flex items-center justify-center text-white text-xl font-extrabold">PS</div>
+                                    <div>
+                                        <p class="text-2xl font-bold text-slate-900">Polyana Silva Cavalcanti</p>
+                                        <p class="text-lg text-slate-500">Local Guide • Nível 7</p>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="mt-10 flex flex-wrap items-center gap-4">
+                        <div class="flex items-center gap-3">
+                            <button type="button" id="review-prev" class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-slate-300 bg-white text-slate-700 transition hover:border-xodo-green hover:text-xodo-green">
+                                <i data-lucide="arrow-left" class="w-5 h-5"></i>
+                            </button>
+                            <button type="button" id="review-next" class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-slate-300 bg-white text-slate-700 transition hover:border-xodo-green hover:text-xodo-green">
+                                <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                            </button>
+                        </div>
+                        <div class="flex items-center gap-2" id="review-dots">
+                            <button type="button" class="review-dot h-2.5 w-8 rounded-full bg-xodo-green" aria-label="Ir para avaliação 1"></button>
+                            <button type="button" class="review-dot h-2.5 w-2.5 rounded-full bg-slate-300" aria-label="Ir para avaliação 2"></button>
+                            <button type="button" class="review-dot h-2.5 w-2.5 rounded-full bg-slate-300" aria-label="Ir para avaliação 3"></button>
+                            <button type="button" class="review-dot h-2.5 w-2.5 rounded-full bg-slate-300" aria-label="Ir para avaliação 4"></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="relative py-28 overflow-hidden">
+        <img src="images/hero.png" alt="Vista da pousada para reserva" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-slate-950/55"></div>
+        <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white" data-aos="zoom-in">
+            <h2 class="text-4xl md:text-6xl font-extrabold leading-tight">
+                Garanta sua reserva na Pousada Sítio Xodó hoje mesmo.
+            </h2>
+            <p class="mt-8 text-xl md:text-2xl leading-10 text-white/90 max-w-4xl mx-auto">
+                Lugares limitados para datas especiais. Solicite nossos pacotes promocionais e fale com a equipe para encontrar a acomodação ideal para a sua viagem.
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4">
+                <a data-wa-message="Olá! Vim pela chamada final da página inicial e quero fazer uma reserva na Pousada Sítio Xodó." class="inline-flex items-center justify-center gap-3 rounded-full bg-[#0D7A4B] px-8 py-5 text-xl font-bold text-white shadow-2xl shadow-black/20 transition hover:bg-[#0B6B41]">
+                    Clique aqui e fale com a gente no WhatsApp
+                    <i data-lucide="message-circle" class="w-6 h-6"></i>
+                </a>
+                <a href="mailto:pousadasitioxodo@gmail.com" class="inline-flex items-center justify-center gap-3 rounded-full border border-white/60 px-8 py-5 text-xl font-bold text-white transition hover:bg-white/10">
+                    Prefiro falar por e-mail
+                    <i data-lucide="mail" class="w-6 h-6"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="py-24 bg-[#F7F4EE]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+                <div class="overflow-hidden rounded-[2rem] shadow-xl shadow-slate-900/10 bg-white" data-aos="fade-right">
+                    <iframe
+                        title="Mapa da Pousada Sítio Xodó"
+                        src="https://www.google.com/maps?q=R.%20da%20Pedreira,%20345%20-%20Serra%20do%20Cip%C3%B3,%20Santana%20do%20Riacho%20-%20MG,%2035847-000&z=13&output=embed"
+                        class="h-[520px] w-full border-0"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+                <div class="rounded-[2rem] bg-white p-8 shadow-xl shadow-slate-900/10" data-aos="fade-left">
+                    <span class="text-sm font-semibold tracking-widest uppercase text-amber-700">Fale com a equipe</span>
+                    <h2 class="mt-3 text-3xl md:text-4xl font-bold text-slate-700 leading-tight">Preencha nosso formulário</h2>
+                    <form class="mt-8 space-y-6" data-wa-form data-form-context="Formulário da página inicial">
+                        <div>
+                            <label for="nome" class="block text-lg font-medium text-slate-700">Nome</label>
+                            <input id="nome" type="text" placeholder="Nome" class="mt-3 w-full rounded-xl border border-slate-200 bg-slate-50 px-5 py-4 text-lg text-slate-700 outline-none transition focus:border-xodo-green focus:bg-white">
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="telefone" class="block text-lg font-medium text-slate-700">Telefone</label>
+                                <input id="telefone" type="tel" placeholder="Telefone" class="mt-3 w-full rounded-xl border border-slate-200 bg-slate-50 px-5 py-4 text-lg text-slate-700 outline-none transition focus:border-xodo-green focus:bg-white">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-lg font-medium text-slate-700">E-mail</label>
+                                <input id="email" type="email" placeholder="E-mail" class="mt-3 w-full rounded-xl border border-slate-200 bg-slate-50 px-5 py-4 text-lg text-slate-700 outline-none transition focus:border-xodo-green focus:bg-white">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="mensagem" class="block text-lg font-medium text-slate-700">Mensagem</label>
+                            <textarea id="mensagem" rows="4" placeholder="Conte um pouco sobre as datas e o tipo de hospedagem que você procura" class="mt-3 w-full rounded-xl border border-slate-200 bg-slate-50 px-5 py-4 text-lg text-slate-700 outline-none transition focus:border-xodo-green focus:bg-white"></textarea>
+                        </div>
+                        <button type="submit" class="inline-flex w-full sm:w-auto items-center justify-center rounded-full bg-[#0D7A4B] px-10 py-4 text-xl font-bold text-white transition hover:bg-[#0B6B41]">
+                            Enviar Mensagem
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-5">
+                <div class="rounded-[1.75rem] bg-white p-6 shadow-lg shadow-slate-900/10 flex items-start gap-5" data-aos="fade-up">
+                    <span class="inline-flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-[#D1A15C] text-white">
+                        <i data-lucide="map-pin" class="w-8 h-8"></i>
+                    </span>
+                    <div>
+                        <h3 class="text-2xl font-bold text-slate-900">Endereço</h3>
+                        <p class="mt-2 text-lg leading-8 text-slate-600">R. da Pedreira, 345 - Serra do Cipó, Santana do Riacho - MG, 35847-000</p>
+                    </div>
+                </div>
+
+                <div class="rounded-[1.75rem] bg-white p-6 shadow-lg shadow-slate-900/10 flex items-start gap-5" data-aos="fade-up" data-aos-delay="100">
+                    <span class="inline-flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-[#D1A15C] text-white">
+                        <i data-lucide="phone-call" class="w-8 h-8"></i>
+                    </span>
+                    <div>
+                        <h3 class="text-2xl font-bold text-slate-900">Telefone</h3>
+                        <p class="mt-2 text-lg leading-8 text-slate-600">(31) 98359-0578</p>
+                    </div>
+                </div>
+
+                <div class="rounded-[1.75rem] bg-white p-6 shadow-lg shadow-slate-900/10 flex items-start gap-5" data-aos="fade-up" data-aos-delay="200">
+                    <span class="inline-flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-[#D1A15C] text-white">
+                        <i data-lucide="mail" class="w-8 h-8"></i>
+                    </span>
+                    <div>
+                        <h3 class="text-2xl font-bold text-slate-900">E-mail</h3>
+                        <p class="mt-2 text-lg leading-8 text-slate-600 break-all">pousadasitioxodo@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#10392F] text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-10">
+                <div>
+                    <div class="flex items-center gap-3">
+                        <img src="images/logo.png" alt="Pousada Sítio Xodó" class="h-12 w-auto object-contain">
+                    </div>
+                    <p class="mt-5 text-lg leading-8 text-white/75">
+                        Refúgio acolhedor na Serra do Cipó para quem busca natureza, conforto e experiências memoráveis em casal, com amigos ou em família.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold">Navegação</h3>
+                    <ul class="mt-5 space-y-3 text-lg text-white/75">
+                        <li><a href="index.html" class="transition hover:text-white">Início</a></li>
+                        <li><a href="#acomodacoes" class="transition hover:text-white">Acomodações</a></li>
+                        <li><a href="#experiencias" class="transition hover:text-white">Experiências</a></li>
+                        <li><a href="#contato" class="transition hover:text-white">Contato</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold">Contato</h3>
+                    <ul class="mt-5 space-y-3 text-lg text-white/75">
+                        <li>pousadasitioxodo@gmail.com</li>
+                        <li>(31) 98359-0578</li>
+                        <li>R. da Pedreira, 345</li>
+                        <li>Serra do Cipó, Santana do Riacho - MG</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold">Atendimento</h3>
+                    <p class="mt-5 text-lg leading-8 text-white/75">Fale com a equipe para reservas, dúvidas sobre acomodações e sugestões de roteiro pela região.</p>
+                    <div class="mt-6 flex items-center gap-3">
+                        <a data-wa-message="Olá! Vim pelo rodapé do site e quero falar sobre uma reserva na Pousada Sítio Xodó." aria-label="WhatsApp" title="WhatsApp" class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/25 text-white transition hover:bg-white/10"><i data-lucide="message-circle" class="h-5 w-5"></i></a>
+                        <a href="mailto:pousadasitioxodo@gmail.com" aria-label="E-mail" title="E-mail" class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/25 text-white transition hover:bg-white/10"><i data-lucide="mail" class="h-5 w-5"></i></a>
+                        <a href="https://www.instagram.com/pousadasitioxodo/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram" class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/25 text-white transition hover:bg-white/10"><i data-lucide="camera" class="h-5 w-5"></i></a>
+                        <a href="https://www.facebook.com/pousadasitioxodopage/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook" class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/25 text-white transition hover:bg-white/10"><i data-lucide="thumbs-up" class="h-5 w-5"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 border-t border-white/10 pt-6 flex flex-col md:flex-row items-center justify-between gap-4 text-base text-white/60">
+                <p>
+                    © 2026 Pousada Sítio Xodó. Todos os direitos reservados.
+                    <br>
+                    Desenvolvido por <a href="https://maisaportfolio.islu.com.br/" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">Maisa Rodrigues</a>.
+                </p>
+                <p>Serra do Cipó, Minas Gerais • Hospedagem com natureza</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="site-interactions.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+        lucide.createIcons();
+
+        const reviewsTrack = document.getElementById('reviews-track');
+        const reviewDots = Array.from(document.querySelectorAll('.review-dot'));
+        const reviewPrev = document.getElementById('review-prev');
+        const reviewNext = document.getElementById('review-next');
+
+        if (reviewsTrack && reviewDots.length) {
+            let currentReview = 0;
+            const totalReviews = reviewDots.length;
+            let autoplayId;
+
+            const renderReview = (index) => {
+                currentReview = (index + totalReviews) % totalReviews;
+                reviewsTrack.style.transform = `translateX(-${currentReview * 100}%)`;
+
+                reviewDots.forEach((dot, dotIndex) => {
+                    dot.classList.toggle('bg-xodo-green', dotIndex === currentReview);
+                    dot.classList.toggle('w-8', dotIndex === currentReview);
+                    dot.classList.toggle('bg-slate-300', dotIndex !== currentReview);
+                    dot.classList.toggle('w-2.5', dotIndex !== currentReview);
+                });
+            };
+
+            const restartAutoplay = () => {
+                window.clearInterval(autoplayId);
+                autoplayId = window.setInterval(() => renderReview(currentReview + 1), 5500);
+            };
+
+            reviewPrev?.addEventListener('click', () => {
+                renderReview(currentReview - 1);
+                restartAutoplay();
+            });
+
+            reviewNext?.addEventListener('click', () => {
+                renderReview(currentReview + 1);
+                restartAutoplay();
+            });
+
+            reviewDots.forEach((dot, index) => {
+                dot.addEventListener('click', () => {
+                    renderReview(index);
+                    restartAutoplay();
+                });
+            });
+
+            renderReview(0);
+            restartAutoplay();
+        }
+    </script>
+</body>
+</html>

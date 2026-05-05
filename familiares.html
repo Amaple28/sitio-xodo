@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suítes Familiares - Pousada Sítio Xodó</title>
+    <link rel="icon" type="image/png" href="images/icon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+        .bg-xodo-green { background-color: #4A6741; }
+        .text-xodo-green { color: #4A6741; }
+        .bg-xodo-beige { background-color: #F9F7F2; }
+        .logo-dark { filter: brightness(0) saturate(100%); }
+        .room-track { transition: transform 0.55s ease; }
+    </style>
+</head>
+    <body class="bg-white text-gray-900 overflow-x-hidden">
+
+    <!-- Simple Nav -->
+    <nav class="bg-white border-b border-gray-100 py-4">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center">
+                <img src="images/logo.png" alt="Pousada Sítio Xodó" class="logo-dark h-10 w-auto object-contain">
+            </a>
+            <a href="index.html" class="text-sm font-bold text-xodo-green flex items-center gap-1">
+                <i data-lucide="arrow-left" class="w-4 h-4"></i> Voltar para Home
+            </a>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="py-16 bg-xodo-beige">
+        <div class="max-w-7xl mx-auto px-4">
+            <nav class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-4">
+                <a href="index.html" class="hover:text-xodo-green">Home</a> / Suítes Familiares
+            </nav>
+            <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 mb-6 leading-tight" data-aos="fade-up">
+                Suítes <br> <span class="text-xodo-green">Familiares</span>
+            </h1>
+            <p class="text-lg text-gray-600 max-w-2xl mb-8" data-aos="fade-up" data-aos-delay="100">
+                Três opções para grupos e famílias: suíte tripla, suíte quádrupla e flat família, com diferentes configurações para acomodar sua viagem com conforto.
+            </p>
+            <div class="flex gap-4" data-aos="fade-up" data-aos-delay="200">
+                <button type="button" data-wa-message="Olá! Vim pela página de Suítes Familiares e quero consultar reserva." class="bg-xodo-green text-white px-8 py-3 rounded-full font-bold shadow-lg hover:bg-green-800 transition">Reservar Agora</button>
+                <a href="#contato" class="border border-gray-200 px-8 py-3 rounded-full font-bold hover:bg-gray-50 transition inline-flex items-center justify-center">Conhecer Mais</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Accommodations List -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4 space-y-24">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center" data-aos="fade-up">
+                <div class="relative rounded-[2rem] overflow-hidden shadow-2xl bg-slate-100" data-room-carousel>
+                    <div class="room-track flex" data-room-track>
+                        <div class="w-full shrink-0" data-room-slide><img src="images/acomodacoes/suite_tripla/PHOTO-2026-04-06-10-14-39.jpg" alt="Suíte Tripla" class="w-full h-[420px] object-cover"></div>
+                        <div class="w-full shrink-0" data-room-slide><img src="images/acomodacoes/suite_tripla/PHOTO-2026-04-06-10-14-39(1).jpg" alt="Suíte Tripla" class="w-full h-[420px] object-cover"></div>
+                        <div class="w-full shrink-0" data-room-slide><img src="images/acomodacoes/suite_tripla/PHOTO-2026-04-06-10-14-40.jpg" alt="Suíte Tripla" class="w-full h-[420px] object-cover"></div>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent pointer-events-none"></div>
+                    <div class="absolute inset-x-0 bottom-5 flex items-center justify-between px-5">
+                        <button type="button" data-room-prev class="inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/85 text-slate-800 shadow-lg"><i data-lucide="arrow-left" class="w-5 h-5"></i></button>
+                        <button type="button" data-room-next class="inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/85 text-slate-800 shadow-lg"><i data-lucide="arrow-right" class="w-5 h-5"></i></button>
+                    </div>
+                    <div class="absolute bottom-5 left-1/2 -translate-x-1/2 flex items-center gap-2">
+                        <button type="button" data-room-dot class="h-2.5 w-8 rounded-full bg-white"></button>
+                        <button type="button" data-room-dot class="h-2.5 w-2.5 rounded-full bg-white/45"></button>
+                        <button type="button" data-room-dot class="h-2.5 w-2.5 rounded-full bg-white/45"></button>
+                    </div>
+                </div>
+                <div>
+                    <span class="bg-green-100 text-xodo-green text-xs font-bold px-3 py-1 rounded-full uppercase mb-4 inline-block">Pequenos grupos e famílias</span>
+                    <h2 class="text-3xl font-bold mb-2">Suíte Tripla</h2>
+                    <div class="text-2xl font-bold text-xodo-green mb-6">Consulte valores <span class="text-sm text-gray-400 font-normal">para sua data</span></div>
+                    <p class="text-gray-600 mb-8 leading-relaxed">Espaço para até 3 pessoas com conforto e privacidade. Ideal para casal com filho, pequenos grupos ou amigos viajando juntos.</p>
+                    <div class="grid grid-cols-2 gap-4 mb-8">
+                        <div class="flex items-center gap-2 text-sm text-gray-600"><i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i> Até 3 pessoas</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-600"><i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i> Banheiro privativo</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-600"><i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i> TV e frigobar</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-600"><i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i> Wi‑Fi fibra</div>
+                    </div>
+                    <a data-wa-message="Olá! Vim pela página de familiares e tenho interesse na Suíte Tripla. Pode me passar disponibilidade e valores?" class="block w-full text-center bg-gray-900 text-white py-4 rounded-full font-bold hover:bg-xodo-green transition shadow-lg">Consultar Disponibilidade</a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center" data-aos="fade-up">
+                <div class="lg:order-2 relative rounded-[2rem] overflow-hidden shadow-2xl bg-slate-100" data-room-carousel>
+                    <div class="room-track flex" data-room-track>
+                        <div class="w-full shrink-0" data-room-slide><img src="images/acomodacoes/suite_quadrupla/PHOTO-2026-04-06-10-14-55.jpg" alt="Suíte Quádrupla" class="w-full h-[420px] object-cover"></div>
+                        <div class="w-full shrink-0" data-room-slide><img src="images/acomodacoes/suite_quadrupla/PHOTO-2026-04-06-10-14-56.jpg" alt="Suíte Quádrupla" class="w-full h-[420px] object-cover"></div>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent pointer-events-none"></div>
+                    <div class="absolute inset-x-0 bottom-5 flex items-center justify-between px-5">
+                        <button type="button" data-room-prev class="inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/85 text-slate-800 shadow-lg"><i data-lucide="arrow-left" class="w-5 h-5"></i></button>
+                        <button type="button" data-room-next class="inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/85 text-slate-800 shadow-lg"><i data-lucide="arrow-right" class="w-5 h-5"></i></button>
+                    </div>
+                    <div class="absolute bottom-5 left-1/2 -translate-x-1/2 flex items-center gap-2">
+                        <button type="button" data-room-dot class="h-2.5 w-8 rounded-full bg-white"></button>
+                        <button type="button" data-room-dot class="h-2.5 w-2.5 rounded-full bg-white/45"></button>
+                    </div>
+                </div>
+                <div class="lg:order-1">
+                    <span class="bg-green-100 text-xodo-green text-xs font-bold px-3 py-1 rounded-full uppercase mb-4 inline-block">Famílias e grupos pequenos</span>
+                    <h2 class="text-3xl font-bold mb-2">Suíte Quádrupla</h2>
+                    <div class="text-2xl font-bold text-xodo-green mb-6">Consulte valores <span class="text-sm text-gray-400 font-normal">para sua data</span></div>
+                    <p class="text-gray-600 mb-8 leading-relaxed">Mais espaço para quem viaja em família ou com amigos, com layout funcional e conforto para até 4 pessoas.</p>
+                    <div class="grid grid-cols-2 gap-4 mb-8">
+                        <div class="flex items-center gap-2 text-sm text-gray-600"><i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i> Até 4 pessoas</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-600"><i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i> Banheiro privativo</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-600"><i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i> TV e frigobar</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-600"><i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i> Wi‑Fi fibra</div>
+                    </div>
+                    <a data-wa-message="Olá! Vim pela página de familiares e tenho interesse na Suíte Quádrupla. Pode me passar disponibilidade e valores?" class="block w-full text-center bg-gray-900 text-white py-4 rounded-full font-bold hover:bg-xodo-green transition shadow-lg">Consultar Disponibilidade</a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center" data-aos="fade-up">
+                <div class="relative rounded-[2rem] overflow-hidden shadow-2xl bg-slate-100" data-room-carousel>
+                    <div class="room-track flex" data-room-track>
+                        <div class="w-full shrink-0" data-room-slide><img src="images/acomodacoes/flat_familia/PHOTO-2026-04-06-10-15-56.jpg" alt="Flat Família" class="w-full h-[420px] object-cover"></div>
+                    </div>
+                </div>
+                <div>
+                    <span class="bg-green-100 text-xodo-green text-xs font-bold px-3 py-1 rounded-full uppercase mb-4 inline-block">Grupos e famílias maiores</span>
+                    <h2 class="text-3xl font-bold mb-2">Flat Família</h2>
+                    <div class="text-2xl font-bold text-xodo-green mb-6">Consulte valores <span class="text-sm text-gray-400 font-normal">para sua data</span></div>
+                    <p class="text-gray-600 mb-8 leading-relaxed">A opção mais espaçosa para estadias em grupo, com layout mais amplo e liberdade para curtir a viagem com conforto.</p>
+                    <div class="grid grid-cols-2 gap-4 mb-8">
+                        <div class="flex items-center gap-2 text-sm text-gray-600"><i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i> Até 6 pessoas</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-600"><i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i> Mais espaço interno</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-600"><i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i> Ideal para grupos</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-600"><i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i> Conforto em família</div>
+                    </div>
+                    <a data-wa-message="Olá! Vim pela página de familiares e tenho interesse no Flat Família. Pode me passar disponibilidade e valores?" class="block w-full text-center bg-gray-900 text-white py-4 rounded-full font-bold hover:bg-xodo-green transition shadow-lg">Consultar Disponibilidade</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="relative py-28 overflow-hidden">
+        <img src="images/hero.png" alt="Vista da pousada para reserva" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-slate-950/55"></div>
+        <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white" data-aos="zoom-in">
+            <h2 class="text-4xl md:text-6xl font-extrabold leading-tight">Garanta sua reserva na Pousada Sítio Xodó hoje mesmo.</h2>
+            <p class="mt-8 text-xl md:text-2xl leading-10 text-white/90 max-w-4xl mx-auto">Lugares limitados para datas especiais. Solicite nossos pacotes promocionais e fale com a equipe para encontrar a acomodação ideal para a sua viagem.</p>
+            <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4">
+                <a data-wa-message="Olá! Vim pela chamada final da página de Suítes Familiares e quero fazer uma reserva." class="inline-flex items-center justify-center gap-3 rounded-full bg-[#0D7A4B] px-8 py-5 text-xl font-bold text-white shadow-2xl shadow-black/20 transition hover:bg-[#0B6B41]">Clique aqui e fale com a gente no WhatsApp<i data-lucide="message-circle" class="w-6 h-6"></i></a>
+                <a href="mailto:pousadasitioxodo@gmail.com" class="inline-flex items-center justify-center gap-3 rounded-full border border-white/60 px-8 py-5 text-xl font-bold text-white transition hover:bg-white/10">Prefiro falar por e-mail<i data-lucide="mail" class="w-6 h-6"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="py-24 bg-[#F7F4EE]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+                <div class="overflow-hidden rounded-[2rem] shadow-xl shadow-slate-900/10 bg-white" data-aos="fade-right">
+                    <iframe title="Mapa da Pousada Sítio Xodó" src="https://www.google.com/maps?q=R.%20da%20Pedreira,%20345%20-%20Serra%20do%20Cip%C3%B3,%20Santana%20do%20Riacho%20-%20MG,%2035847-000&z=13&output=embed" class="h-[520px] w-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+                <div class="rounded-[2rem] bg-white p-8 shadow-xl shadow-slate-900/10" data-aos="fade-left">
+                    <span class="text-sm font-semibold tracking-widest uppercase text-amber-700">Fale com a equipe</span>
+                    <h2 class="mt-3 text-3xl md:text-4xl font-bold text-slate-700 leading-tight">Preencha nosso formulário</h2>
+                    <form class="mt-8 space-y-6" data-wa-form data-form-context="Formulário da página de Suítes Familiares">
+                        <div>
+                            <label for="nome-fa" class="block text-lg font-medium text-slate-700">Nome</label>
+                            <input id="nome-fa" type="text" placeholder="Nome" class="mt-3 w-full rounded-xl border border-slate-200 bg-slate-50 px-5 py-4 text-lg text-slate-700 outline-none transition focus:border-xodo-green focus:bg-white">
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="telefone-fa" class="block text-lg font-medium text-slate-700">Telefone</label>
+                                <input id="telefone-fa" type="tel" placeholder="Telefone" class="mt-3 w-full rounded-xl border border-slate-200 bg-slate-50 px-5 py-4 text-lg text-slate-700 outline-none transition focus:border-xodo-green focus:bg-white">
+                            </div>
+                            <div>
+                                <label for="email-fa" class="block text-lg font-medium text-slate-700">E-mail</label>
+                                <input id="email-fa" type="email" placeholder="E-mail" class="mt-3 w-full rounded-xl border border-slate-200 bg-slate-50 px-5 py-4 text-lg text-slate-700 outline-none transition focus:border-xodo-green focus:bg-white">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="mensagem-fa" class="block text-lg font-medium text-slate-700">Mensagem</label>
+                            <textarea id="mensagem-fa" rows="4" placeholder="Conte um pouco sobre as datas e o tipo de hospedagem que você procura" class="mt-3 w-full rounded-xl border border-slate-200 bg-slate-50 px-5 py-4 text-lg text-slate-700 outline-none transition focus:border-xodo-green focus:bg-white"></textarea>
+                        </div>
+                        <button type="submit" class="inline-flex w-full sm:w-auto items-center justify-center rounded-full bg-[#0D7A4B] px-10 py-4 text-xl font-bold text-white transition hover:bg-[#0B6B41]">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-5">
+                <div class="rounded-[1.75rem] bg-white p-6 shadow-lg shadow-slate-900/10 flex items-start gap-5" data-aos="fade-up">
+                    <span class="inline-flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-[#D1A15C] text-white"><i data-lucide="map-pin" class="w-8 h-8"></i></span>
+                    <div>
+                        <h3 class="text-2xl font-bold text-slate-900">Endereço</h3>
+                        <p class="mt-2 text-lg leading-8 text-slate-600">R. da Pedreira, 345 - Serra do Cipó, Santana do Riacho - MG, 35847-000</p>
+                    </div>
+                </div>
+
+                <div class="rounded-[1.75rem] bg-white p-6 shadow-lg shadow-slate-900/10 flex items-start gap-5" data-aos="fade-up" data-aos-delay="100">
+                    <span class="inline-flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-[#D1A15C] text-white"><i data-lucide="phone-call" class="w-8 h-8"></i></span>
+                    <div>
+                        <h3 class="text-2xl font-bold text-slate-900">Telefone</h3>
+                        <p class="mt-2 text-lg leading-8 text-slate-600">(31) 98359-0578</p>
+                    </div>
+                </div>
+
+                <div class="rounded-[1.75rem] bg-white p-6 shadow-lg shadow-slate-900/10 flex items-start gap-5" data-aos="fade-up" data-aos-delay="200">
+                    <span class="inline-flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-[#D1A15C] text-white"><i data-lucide="mail" class="w-8 h-8"></i></span>
+                    <div>
+                        <h3 class="text-2xl font-bold text-slate-900">E-mail</h3>
+                        <p class="mt-2 text-lg leading-8 text-slate-600 break-all">pousadasitioxodo@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#10392F] text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-10">
+                <div>
+                    <div class="flex items-center gap-3"><img src="images/logo.png" alt="Pousada Sítio Xodó" class="h-12 w-auto object-contain"></div>
+                    <p class="mt-5 text-lg leading-8 text-white/75">Refúgio acolhedor na Serra do Cipó para quem busca natureza, conforto e experiências memoráveis em casal, com amigos ou em família.</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold">Navegação</h3>
+                    <ul class="mt-5 space-y-3 text-lg text-white/75"><li><a href="index.html" class="transition hover:text-white">Início</a></li><li><a href="apartamentos.html" class="transition hover:text-white">Apartamentos</a></li><li><a href="chales.html" class="transition hover:text-white">Chalés</a></li><li><a href="familiares.html" class="transition hover:text-white">Familiares</a></li></ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold">Contato</h3>
+                    <ul class="mt-5 space-y-3 text-lg text-white/75"><li>pousadasitioxodo@gmail.com</li><li>(31) 98359-0578</li><li>R. da Pedreira, 345</li><li>Serra do Cipó, Santana do Riacho - MG</li></ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold">Atendimento</h3>
+                    <p class="mt-5 text-lg leading-8 text-white/75">Fale com a equipe para reservas, dúvidas sobre acomodações e sugestões de roteiro pela região.</p>
+                    <div class="mt-6 flex items-center gap-3"><a data-wa-message="Olá! Vim pelo rodapé da página de Suítes Familiares e quero falar sobre reserva." aria-label="WhatsApp" title="WhatsApp" class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/25 text-white transition hover:bg-white/10"><i data-lucide="message-circle" class="h-5 w-5"></i></a><a href="mailto:pousadasitioxodo@gmail.com" aria-label="E-mail" title="E-mail" class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/25 text-white transition hover:bg-white/10"><i data-lucide="mail" class="h-5 w-5"></i></a><a href="https://www.instagram.com/pousadasitioxodo/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram" class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/25 text-white transition hover:bg-white/10"><i data-lucide="camera" class="h-5 w-5"></i></a><a href="https://www.facebook.com/pousadasitioxodopage/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook" class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/25 text-white transition hover:bg-white/10"><i data-lucide="thumbs-up" class="h-5 w-5"></i></a></div>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-white/10 pt-6 flex flex-col md:flex-row items-center justify-between gap-4 text-base text-white/60">
+                <p>
+                    © 2026 Pousada Sítio Xodó. Todos os direitos reservados.
+                    <br>
+                    Desenvolvido por <a href="https://maisaportfolio.islu.com.br/" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">Maisa Rodrigues</a>.
+                </p>
+                <p>Serra do Cipó, Minas Gerais • Hospedagem com natureza</p></div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="accommodation-carousel.js"></script>
+    <script src="site-interactions.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+        lucide.createIcons();
+    </script>
+</body>
+</html>
